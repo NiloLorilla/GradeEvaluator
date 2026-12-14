@@ -1,0 +1,11 @@
+C:\Users\DEONILO\source\repos\GradesEvalulatorLabAct3\GradesEvalulatorLabAct3\obj\Debug\GradesEvalulatorLabAct3.csproj.AssemblyReference.cache
+C:\Users\DEONILO\source\repos\GradesEvalulatorLabAct3\GradesEvalulatorLabAct3\obj\Debug\GradesEvalulatorLabAct3.Form1.resources
+C:\Users\DEONILO\source\repos\GradesEvalulatorLabAct3\GradesEvalulatorLabAct3\obj\Debug\GradesEvalulatorLabAct3.Form2.resources
+C:\Users\DEONILO\source\repos\GradesEvalulatorLabAct3\GradesEvalulatorLabAct3\obj\Debug\GradesEvalulatorLabAct3.Properties.Resources.resources
+C:\Users\DEONILO\source\repos\GradesEvalulatorLabAct3\GradesEvalulatorLabAct3\obj\Debug\GradesEvalulatorLabAct3.csproj.GenerateResource.cache
+C:\Users\DEONILO\source\repos\GradesEvalulatorLabAct3\GradesEvalulatorLabAct3\obj\Debug\GradesEvalulatorLabAct3.csproj.CoreCompileInputs.cache
+C:\Users\DEONILO\source\repos\GradesEvalulatorLabAct3\GradesEvalulatorLabAct3\bin\Debug\GradesEvalulatorLabAct3.exe.config
+C:\Users\DEONILO\source\repos\GradesEvalulatorLabAct3\GradesEvalulatorLabAct3\bin\Debug\GradesEvalulatorLabAct3.exe
+C:\Users\DEONILO\source\repos\GradesEvalulatorLabAct3\GradesEvalulatorLabAct3\bin\Debug\GradesEvalulatorLabAct3.pdb
+C:\Users\DEONILO\source\repos\GradesEvalulatorLabAct3\GradesEvalulatorLabAct3\obj\Debug\GradesEvalulatorLabAct3.exe
+C:\Users\DEONILO\source\repos\GradesEvalulatorLabAct3\GradesEvalulatorLabAct3\obj\Debug\GradesEvalulatorLabAct3.pdb
